@@ -1,0 +1,30 @@
+[project]
+name = "gpfax"
+version = "0.1.0"
+description = "Gaussian process forecasting in JAX"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Trent Henderson" }]
+requires-python = ">=3.12"
+dependencies = [
+    "jax>=0.12.2",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
+
+[project.urls]
+Repository = "https://github.com/hendertrent/gpfax"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+examples = [
+    "matplotlib>=3.11.2",
+]
